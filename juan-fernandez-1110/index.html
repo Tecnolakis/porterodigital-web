@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portero digital · Juan Fernandez 1110</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#8CC63F">
+<link rel="icon" href="/isotipo.svg" type="image/svg+xml">
+<link rel="icon" href="/isotipo.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="claude:search" content="Portero virtual que se abre al escanear un código QR en la puerta. El visitante elige entre tocar el timbre, pedir ser atendido por videollamada o llamada, o dejar un mensaje, y la página abre WhatsApp con el aviso ya escrito para la persona elegida. Se ve como un panel de portero eléctrico con botones grandes para el celular.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#221f1c);--ink:light-dark(#14110f,#f2efea);--mute:light-dark(#5e5852,#a9a29a);--line:light-dark(#d4cfc8,#3a3531);--acc:#8CC63F;--acc2:light-dark(#4d7f1c,#a6d96a);--on:#13250a;--wa:#128c4a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+header{background:var(--acc);color:var(--on);padding:28px 20px 72px}
+header div,main{max-width:520px;margin:0 auto}
+header p{margin:0;opacity:.85;font-size:15px}
+.dir{color:#b0001e}
+h1{margin:4px 0 0;font-size:clamp(30px,8vw,40px);line-height:1.05;font-weight:700}
+main{padding:0 16px 40px;margin-top:-52px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 10px 30px rgb(0 0 0/.12)}
+.opt{display:flex;align-items:center;gap:16px;width:100%;min-height:84px;padding:14px 16px;margin:0 0 12px;border:1px solid var(--line);border-radius:14px;background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.opt:last-child{margin:0}
+.opt:hover{border-color:var(--acc)}
+.opt svg{flex:none;width:48px;height:48px;padding:11px;border-radius:50%;background:var(--acc);color:var(--on)}
+.opt b{display:block;font-size:19px}
+.opt span{color:var(--mute);font-size:14px}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+.back{background:none;border:0;color:var(--acc2);font:600 15px/1 inherit;font-family:inherit;padding:10px 0;margin:0 0 6px;cursor:pointer;min-height:44px}
+h2{font-size:24px;line-height:1.15;margin:0 0 6px}
+.hint{color:var(--mute);margin:0 0 16px;font-size:15px}
+label{display:block;font-weight:600;font-size:15px;margin:0 0 6px}
+input,textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin:0 0 14px}
+textarea{min-height:110px;resize:vertical}
+.who{border-top:1px solid var(--line);padding:14px 0 0;margin:14px 0 0}
+.who h3{margin:0 0 10px;font-size:18px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 16px;border-radius:12px;background:var(--wa);color:#fff;font-weight:700;text-decoration:none;margin:0 0 8px;text-align:center}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.off{background:var(--line);color:var(--mute);pointer-events:none}
+.num{color:var(--mute);font-size:14px;margin:0}
+.note{font-size:14px;color:var(--mute);background:var(--bg);border-radius:10px;padding:10px 12px;margin:0 0 14px}
+.warn{background:#fff3cd;color:#5c4400;border-radius:12px;padding:12px 14px;margin:0 0 14px;font-size:14px}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:0 16px 28px}
+.ad{display:block;max-width:520px;margin:18px auto 0;padding:14px 16px;border-radius:14px;background:var(--acc);color:var(--on);text-decoration:none;font-size:15px;line-height:1.35}
+.ad b{display:block;font-size:17px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div><h1>Hola, soy el portero digital de <span class="dir">Juan Fernandez 1110</span>. ¿Qué desea hacer?</h1></div></header>
+<main>
+  <div id="cfg" class="warn" hidden>Faltan cargar los números de teléfono en la configuración de esta página.</div>
+
+  <section id="home" class="card">
+    <button class="opt" data-go="timbre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><div><b>Tocar timbre</b><span>Avisamos que usted está en la puerta</span></div></button>
+    <button class="opt" data-go="atencion"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg><div><b>Ser atendido</b><span>Videollamada o llamada</span></div></button>
+    <button class="opt" data-go="mensaje"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><div><b>Dejar un mensaje</b><span>Por WhatsApp</span></div></button>
+  </section>
+
+  <section id="timbre" class="card" hidden>
+    <button class="back" data-go="home">← Volver</button>
+    <h2>Tocar timbre</h2>
+    <p class="hint">Se abrirá su WhatsApp con el aviso ya escrito. Solo tiene que tocar Enviar.</p>
+    <label for="tn">Su nombre (opcional)</label>
+    <input id="tn" autocomplete="name" placeholder="Ej.: Laura, delivery, correo">
+    <div class="list" data-kind="timbre"></div>
+  </section>
+
+  <section id="atencion" class="card" hidden>
+    <button class="back" data-go="home">← Volver</button>
+    <h2>Ser atendido</h2>
+    <p class="note">Para videollamada: se abre el chat de WhatsApp. Envíe el mensaje y toque el ícono de la cámara arriba a la derecha.</p>
+    <div class="list" data-kind="atencion"></div>
+  </section>
+
+  <section id="mensaje" class="card" hidden>
+    <button class="back" data-go="home">← Volver</button>
+    <h2>Dejar un mensaje</h2>
+    <p class="hint">Escríbalo aquí y elija a quién enviarlo. Se abre WhatsApp con el texto listo.</p>
+    <label for="mn">Su nombre</label>
+    <input id="mn" autocomplete="name">
+    <label for="mt">Mensaje</label>
+    <textarea id="mt" placeholder="Escriba su mensaje"></textarea>
+    <div class="list" data-kind="mensaje"></div>
+  </section>
+</main>
+<footer>Si no tiene WhatsApp, use “Ser atendido” → Llamar.
+  <a class="ad" href="https://www.porterodigital.com.ar" target="_blank" rel="noopener"><b>www.porterodigital.com.ar</b>Súmese a esta comunidad</a>
+</footer>
+
+<script>
+{
+// ===== CONFIGURACIÓN: cambiá solo esto =====
+// Teléfonos en formato internacional sin + ni espacios. Argentina celular: 549 + código de área + número (ej.: 5491122334455)
+const C = {
+  personas: [
+    { nombre: 'Pablo', tel: '5493468509019' },
+    { nombre: 'Mi', tel: '5493468415500' }
+  ]
+};
+// ===========================================
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clean = t => String(t).replace(/\D/g, '');
+const wa = (tel, txt) => 'https://wa.me/' + clean(tel) + '?text=' + encodeURIComponent(txt);
+const pretty = t => { t = clean(t); return t ? '+' + t : ''; };
+
+if (C.personas.some(p => !clean(p.tel))) $('#cfg').hidden = false;
+
+const texts = {
+  timbre: p => { const n = $('#tn').value.trim(); return '🔔 Hola ' + p.nombre + ', ' + (n ? 'soy ' + n + ' y ' : '') + 'estoy en la puerta tocando el timbre.'; },
+  atencion: p => 'Hola ' + p.nombre + ', estoy en la puerta y quisiera ser atendido. Te hago una videollamada.',
+  mensaje: p => { const n = $('#mn').value.trim(), m = $('#mt').value.trim(); return '💬 Mensaje dejado en la puerta' + (n ? ' por ' + n : '') + ':\n\n' + (m || '(sin texto)'); }
+};
+
+const render = () => {
+  for (const box of document.querySelectorAll('.list')) {
+    const k = box.dataset.kind;
+    box.innerHTML = C.personas.map((p, i) => {
+      const ok = !!clean(p.tel);
+      const label = k === 'timbre' ? 'Avisar a ' : k === 'mensaje' ? 'Enviar a ' : 'Videollamada con ';
+      let h = '<div class="who"><h3>' + esc(p.nombre) + '</h3>' +
+        '<a class="btn' + (ok ? '' : ' off') + '" data-i="' + i + '" data-k="' + k + '" href="#" target="_blank" rel="noopener">' + label + esc(p.nombre) + ' por WhatsApp</a>';
+      if (k === 'atencion') h += '<a class="btn alt' + (ok ? '' : ' off') + '" href="' + (ok ? 'tel:+' + clean(p.tel) : '#') + '">Llamar por teléfono</a>';
+      return h + '</div>';
+    }).join('');
+  }
+  refresh();
+};
+
+const refresh = () => {
+  for (const a of document.querySelectorAll('a[data-k]')) {
+    const p = C.personas[+a.dataset.i];
+    if (clean(p.tel)) a.href = wa(p.tel, texts[a.dataset.k](p));
+  }
+};
+
+const show = id => {
+  for (const s of document.querySelectorAll('main > section')) s.hidden = s.id !== id;
+  window.scrollTo(0, 0);
+};
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-go]');
+  if (b) show(b.dataset.go);
+});
+document.addEventListener('input', refresh);
+
+render();
+}
+</script>
+</body>
+</html>
