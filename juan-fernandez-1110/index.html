@@ -5,23 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portero digital · Juan Fernandez 1110</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#8CC63F">
+<meta name="theme-color" content="#0F4C5C">
 <link rel="icon" href="/isotipo.svg" type="image/svg+xml">
 <link rel="icon" href="/isotipo.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="claude:search" content="Portero virtual que se abre al escanear un código QR en la puerta. El visitante elige entre tocar el timbre, pedir ser atendido por videollamada o llamada, o dejar un mensaje, y la página abre WhatsApp con el aviso ya escrito para la persona elegida. Se ve como un panel de portero eléctrico con botones grandes para el celular.">
+<meta name="claude:search" content="Portero virtual que se abre al escanear un código QR en la puerta. El visitante elige entre tocar el timbre, pedir ser atendido por videollamada o llamada, o dejar un mensaje, y la página abre WhatsApp con el aviso ya escrito para la persona elegida. Se ve como un panel de portero eléctrico en petróleo y verde menta con botones grandes para el celular.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#221f1c);--ink:light-dark(#14110f,#f2efea);--mute:light-dark(#5e5852,#a9a29a);--line:light-dark(#d4cfc8,#3a3531);--acc:#8CC63F;--acc2:light-dark(#4d7f1c,#a6d96a);--on:#13250a;--wa:#128c4a}
+:root{color-scheme:light dark;--bg:light-dark(#EEF6F4,#0b1d22);--panel:light-dark(#fff,#12292f);--ink:light-dark(#0F4C5C,#e8f3f1);--mute:light-dark(#4F6B73,#9bb5ba);--line:light-dark(#DFE9E7,#24404a);--pet:#0F4C5C;--noche:#0A3642;--acc:#17A06C;--acc2:light-dark(#128A5A,#3DDC97);--menta:#3DDC97;--on:#fff;--wa:#17A06C}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
-header{background:var(--acc);color:var(--on);padding:28px 20px 72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito",system-ui,"Segoe UI",sans-serif;overflow-x:clip;min-height:100vh}
+header{background:var(--pet);color:#fff;padding:22px 20px 72px}
+header img{display:block;height:26px;width:auto;margin:0 0 18px}
 header div,main{max-width:520px;margin:0 auto}
 header p{margin:0;opacity:.85;font-size:15px}
-.dir{color:#b0001e}
-h1{margin:4px 0 0;font-size:clamp(30px,8vw,40px);line-height:1.05;font-weight:700}
+.dir{color:var(--menta)}
+h1{margin:4px 0 0;font-size:clamp(30px,8vw,40px);line-height:1.08;font-weight:800}
 main{padding:0 16px 40px;margin-top:-52px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 10px 30px rgb(0 0 0/.12)}
 .opt{display:flex;align-items:center;gap:16px;width:100%;min-height:84px;padding:14px 16px;margin:0 0 12px;border:1px solid var(--line);border-radius:14px;background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
@@ -46,13 +47,13 @@ textarea{min-height:110px;resize:vertical}
 .note{font-size:14px;color:var(--mute);background:var(--bg);border-radius:10px;padding:10px 12px;margin:0 0 14px}
 .warn{background:#fff3cd;color:#5c4400;border-radius:12px;padding:12px 14px;margin:0 0 14px;font-size:14px}
 footer{text-align:center;color:var(--mute);font-size:13px;padding:0 16px 28px}
-.ad{display:block;max-width:520px;margin:18px auto 0;padding:14px 16px;border-radius:14px;background:var(--acc);color:var(--on);text-decoration:none;font-size:15px;line-height:1.35}
-.ad b{display:block;font-size:17px}
+.ad{display:block;max-width:520px;margin:18px auto 0;padding:14px 16px;border-radius:14px;background:var(--noche);color:#fff;text-decoration:none;font-size:15px;line-height:1.35}
+.ad b{display:block;font-size:17px;color:var(--menta)}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
-<header><div><h1>Hola, soy el portero digital de <span class="dir">Juan Fernandez 1110</span>. ¿Qué desea hacer?</h1></div></header>
+<header><div><img src="/img/isologo-horizontal-negativo.svg" alt="Portero Digital" width="125" height="26"><h1>Hola, soy el portero digital de <span class="dir">Juan Fernandez 1110</span>. ¿Qué desea hacer?</h1></div></header>
 <main>
   <div id="cfg" class="warn" hidden>Faltan cargar los números de teléfono en la configuración de esta página.</div>
 
