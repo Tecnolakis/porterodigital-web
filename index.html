@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portero Digital · Portero eléctrico por QR y WhatsApp</title>
-<meta name="description" content="Portero Digital: un código QR en la puerta para que sus visitas toquen timbre, pidan ser atendidas o le dejen un mensaje por WhatsApp. Sin cables, sin obra y sin apps.">
+<meta name="description" content="Portero Digital: un código QR en la puerta para que sus visitas toquen el timbre por videollamada o le dejen un mensaje por WhatsApp. Sin cables, sin obra y sin apps.">
 <link rel="canonical" href="https://www.porterodigital.com.ar/">
 <meta name="theme-color" content="#0A3642">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
 <meta property="og:site_name" content="Portero Digital">
 <meta property="og:title" content="Portero Digital · Su timbre, ahora en el celular de quien llega">
-<meta property="og:description" content="Un QR en la puerta: timbre, atención y mensajes por WhatsApp. Sin cables, sin obra y sin apps.">
+<meta property="og:description" content="Un QR en la puerta: timbre por videollamada y mensajes por WhatsApp. Sin cables, sin obra y sin apps.">
 <meta property="og:url" content="https://www.porterodigital.com.ar/">
 <meta property="og:image" content="https://www.porterodigital.com.ar/porterodigital.jpg">
 <meta property="og:image:width" content="1200">
@@ -30,7 +30,7 @@
       "name": "Portero Digital",
       "url": "https://www.porterodigital.com.ar/",
       "logo": "https://www.porterodigital.com.ar/isotipo.png",
-      "description": "Portero eléctrico por código QR: timbre, atención y mensajes por WhatsApp.",
+      "description": "Portero eléctrico por código QR: timbre por videollamada y mensajes por WhatsApp.",
       "areaServed": { "@type": "Country", "name": "Argentina" }
     },
     {
@@ -44,7 +44,7 @@
   ]
 }
 </script>
-<meta name="claude:search" content="Sitio web promocional de Portero Digital, un portero eléctrico por código QR: el visitante escanea el QR de la puerta y puede tocar timbre, pedir ser atendido o dejar un mensaje por WhatsApp. Muestra cómo funciona en tres pasos, qué puede hacer el visitante, ventajas, preguntas frecuentes y un botón para pedirlo. Estilo landing page en petróleo y verde menta con un celular que muestra la pantalla del portero.">
+<meta name="claude:search" content="Sitio web promocional de Portero Digital, un portero eléctrico por código QR: el visitante escanea el QR de la puerta y puede tocar el timbre por videollamada o dejar un mensaje por WhatsApp. Muestra cómo funciona en tres pasos, qué puede hacer el visitante, ventajas, preguntas frecuentes y un botón para pedirlo. Estilo landing page en petróleo y verde menta con un celular que muestra la pantalla del portero.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -93,7 +93,7 @@ h2{font-size:clamp(28px,4.4vw,40px);line-height:1.1;margin:0 0 12px;font-weight:
 .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--verde);color:#fff;font-weight:900;font-size:20px;margin-bottom:14px}
 .step h3,.opt h3{margin:0 0 6px;font-size:20px;font-weight:800}
 .step p,.opt p{margin:0;color:var(--mute)}
-.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .opt{border:1px solid var(--line);border-radius:18px;padding:24px}
 .opt svg{width:52px;height:52px;padding:12px;border-radius:50%;background:var(--soft);color:var(--verde);margin-bottom:14px}
 @media(max-width:820px){.hero .wrap,.steps,.opts{grid-template-columns:minmax(0,1fr)}.hero{padding-top:32px}.ctas{margin-bottom:32px}}
@@ -131,18 +131,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <header class="hero" id="inicio"><div class="wrap">
   <div>
     <h1>Su timbre, ahora en el <em>celular</em> de quien llega.</h1>
-    <p>Un código QR en la puerta. El visitante lo escanea y puede tocar timbre, pedir ser atendido o dejarle un mensaje. Usted lo recibe por WhatsApp, esté donde esté.</p>
+    <p>Un código QR en la puerta. El visitante lo escanea y puede tocar el timbre o dejarle un mensaje. Usted lo atiende por videollamada o lo recibe por WhatsApp, esté donde esté.</p>
     <div class="ctas">
       <a class="btn dark js-cta" href="#contacto">Quiero mi portero</a>
-      <a class="btn line" style="color:#fff" id="demo" href="juan-fernandez-1110/" target="_blank" rel="noopener">Ver un ejemplo</a>
     </div>
   </div>
   <div class="phone" aria-label="Pantalla del portero en un celular">
     <div class="screen">
       <div class="scr-h">Hola, soy el portero digital de <span>Belgrano 450</span>. ¿Qué desea hacer?</div>
       <div class="scr-c">
-        <div class="scr-o"><i></i><div><b>Tocar timbre</b><small>Avisamos que usted está en la puerta</small></div></div>
-        <div class="scr-o"><i></i><div><b>Ser atendido</b><small>Videollamada o llamada</small></div></div>
+        <div class="scr-o"><i></i><div><b>Tocar timbre</b><small>Videollamada</small></div></div>
         <div class="scr-o"><i></i><div><b>Dejar un mensaje</b><small>Por WhatsApp</small></div></div>
       </div>
       <div class="scr-f"></div>
@@ -156,16 +154,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="steps">
     <div class="step"><h3>Pegue el QR en la puerta</h3><p>Le entregamos su código QR listo para imprimir, con su dirección y sus contactos ya configurados.</p></div>
     <div class="step"><h3>El visitante lo escanea</h3><p>Con la cámara del celular se abre su portero: elige qué quiere hacer con un solo toque.</p></div>
-    <div class="step"><h3>Usted recibe el aviso</h3><p>Le llega un WhatsApp con el mensaje listo. Puede responder, llamar o abrir sus cámaras.</p></div>
+    <div class="step"><h3>Usted recibe el aviso</h3><p>Le suena el timbre en el celular y atiende por videollamada. Si le dejan un mensaje, le llega por WhatsApp.</p></div>
   </div>
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
   <h2>Qué puede hacer quien llega</h2>
-  <p class="lead">Tres opciones claras, pensadas para que cualquiera las entienda.</p>
+  <p class="lead">Dos opciones claras, pensadas para que cualquiera las entienda.</p>
   <div class="opts">
-    <div class="opt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><h3>Tocar timbre</h3><p>Le avisa que hay alguien en la puerta, con su nombre si lo quiere dejar. Usted mira sus cámaras y decide.</p></div>
-    <div class="opt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg><h3>Ser atendido</h3><p>Videollamada por WhatsApp o llamada directa, para hablar cara a cara sin abrir la puerta.</p></div>
+    <div class="opt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><h3>Tocar timbre</h3><p>Le suena una videollamada en el celular: ve y habla cara a cara con quien está en la puerta, sin abrirla.</p></div>
     <div class="opt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><h3>Dejar un mensaje</h3><p>Si no hay nadie, el visitante escribe su mensaje y le llega por WhatsApp. Nada se pierde.</p></div>
   </div>
 </div></section>
@@ -191,8 +188,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section id="preguntas" style="padding-top:0"><div class="wrap faq">
   <h2>Preguntas frecuentes</h2>
   <details><summary>¿El visitante necesita instalar una app?</summary><p>No. Escanea el QR con la cámara del celular y se abre el portero en el navegador. Para avisar por WhatsApp necesita tener WhatsApp y conexión a internet.</p></details>
-  <details><summary>¿Cuántas personas pueden recibir los avisos?</summary><p>Las que usted quiera. Cada una aparece con su nombre y el visitante elige a quién avisar.</p></details>
-  <details><summary>¿Puedo ver quién está en la puerta?</summary><p>Sí, si tiene cámaras con app (por ejemplo Hik-Connect, Ezviz o Imou): al recibir el aviso, abre la app y mira. También puede atender por videollamada.</p></details>
+  <details><summary>¿Cuántas personas pueden recibir los avisos?</summary><p>Las que usted quiera. El timbre les suena a todas y atiende quien pueda.</p></details>
+  <details><summary>¿Puedo ver quién está en la puerta?</summary><p>Sí: al atender el timbre lo ve por videollamada. Y si tiene cámaras con app (por ejemplo Hik-Connect, Ezviz o Imou), también puede mirarlas.</p></details>
   <details><summary>¿Se puede cambiar algo después?</summary><p>Sí. Los textos, los contactos y los colores se cambian sin reimprimir el QR.</p></details>
   <details><summary>¿Qué pasa si no hay nadie en casa?</summary><p>El aviso le llega igual al celular, esté donde esté. Y el visitante siempre puede dejar un mensaje.</p></details>
   <details><summary>¿Cuánto cuesta?</summary><p>Consúltenos y le armamos una propuesta según lo que necesite.</p></details>
@@ -204,7 +201,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <p>Escríbanos y en poco tiempo tiene su QR listo para pegar en la puerta.</p>
   <div class="ctas">
     <a class="btn dark" id="wa" href="#contacto" target="_blank" rel="noopener">Escribir por WhatsApp</a>
-    <a class="btn line" style="color:#fff" href="juan-fernandez-1110/" target="_blank" rel="noopener">Probar el ejemplo</a>
   </div>
 </div></section>
 
